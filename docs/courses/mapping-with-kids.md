@@ -15,7 +15,7 @@ India and a satellite view, and by the last session they turn their maps into
 interactive maps they can click and explore.
 
 No experience is needed. Each session builds on the one before it. Sessions are
-one-to-one, so your child gets my full attention.
+one-to-one, so your child gets the course instructor's full attention.
 
 ## Who is this for
 
@@ -42,11 +42,11 @@ one-to-one, so your child gets my full attention.
 
 | | |
 |---|---|
-| **When** | 4 days of your choice in January 2027, 1 hour each. Weekdays 5 to 6 pm. On Saturday and Sunday I am available all day: email me to book a time that suits you. |
-| **Format** | One-to-one. I teach only one child at a time. |
+| **When** | 4 days of your choice in January 2027, 1 hour each. Weekdays 5 to 6 pm. On Saturday and Sunday, courses run all day: email to book a time that suits you. |
+| **Format** | One-to-one. The course instructor teaches only one child at a time. |
 | **Ages** | 10+ |
 | **Fee** | Rs 2,000 per child, for all 4 sessions |
-| **Also included** | Lifelong mentorship for a project of their choice. If your child gets curious about a topic and wants to explore it with maps, I will gladly guide them through it. |
+| **Also included** | Lifelong mentorship for a project of their choice. If your child gets curious about a topic and wants to explore it with maps, the course instructor will gladly guide them through it. |
 
 ## How to register
 
