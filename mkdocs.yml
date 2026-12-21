@@ -1,5 +1,5 @@
 site_name: Mapping with Kids
-site_description: Hands-on map making and coding courses and activities for children in Bengaluru, taught by a Geospatial Specialist.
+site_description: Hands-on map making and GIS courses for children aged 10+, taught online and one-to-one across India, plus in-person activities in Bengaluru, by a Geospatial Specialist.
 site_author: Sonia Das
 site_url: https://soniadas123.github.io/mapping-with-kids/
 copyright: Copyright &copy; 2026 Sonia Das
@@ -13,6 +13,7 @@ nav:
       - From Paper to Map: activities/from-paper-to-map.md
   - Talks:
       - Children's Day 2026: talks/childrens-day-2026.md
+  - Questions parents ask: faq.md
   - Feedback: feedback.md
 
 theme:

@@ -6,9 +6,10 @@ hide:
 
 # Mapping with Kids
 
-Hands-on courses and activities in maps, satellites and code for children in
-Bengaluru, taught by Geospatial Specialist
+Hands-on courses and activities in maps, satellites and code for children,
+taught by Bengaluru-based Geospatial Specialist
 [Sonia Das](https://soniadas123.github.io/soniadas/).
+Online courses for children across India; in-person activities in Bengaluru.
 
 Children learn the way people who make maps for a living work. They use real
 data about places they know, make maps that answer questions, and finish with
@@ -94,5 +95,7 @@ Write to [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com).
 
 Follow [Mapping with Kids on LinkedIn](https://www.linkedin.com/company/mapping-with-kids/){ target="_blank" rel="noopener" } for new courses,
 talks and children's maps.
+
+Have a question? See [Questions parents ask](faq.md).
 
 Already joined a session? [Tell us how it went](feedback.md).

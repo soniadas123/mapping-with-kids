@@ -43,6 +43,7 @@ one-to-one, so your child gets the course instructor's full attention.
 | | |
 |---|---|
 | **When** | 4 days of your choice in January 2027, 1 hour each. Weekdays 5 to 6 pm. On Saturday and Sunday, courses run all day: email to book a time that suits you. |
+| **Where** | Online |
 | **Format** | One-to-one. The course instructor teaches only one child at a time. |
 | **Ages** | 10+ |
 | **Fee** | Rs 2,000 per child, for all 4 sessions |
