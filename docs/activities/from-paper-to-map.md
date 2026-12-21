@@ -49,3 +49,5 @@ map-making software to see everyone's drawings on one map.
 
 Write to [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com) to book a seat
 or to know more.
+
+Or call / WhatsApp +91 99161 28434.

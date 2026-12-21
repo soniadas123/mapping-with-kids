@@ -50,3 +50,5 @@ No experience is needed. Each session builds on the one before it.
 ## How to register
 
 Write to [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com) to book a seat.
+
+Or call / WhatsApp +91 99161 28434.
