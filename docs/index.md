@@ -69,6 +69,20 @@ full course needed.
 
 </div>
 
+## Talks
+
+<div class="grid cards" markdown>
+
+-   **TODO: Talk title**
+
+    ---
+
+    Talk &middot; Children's Day, 14 November 2026 &middot; Free
+
+    [Talk details](talks/childrens-day-2026.md)
+
+</div>
+
 ## To know more
 
 Write to [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com).

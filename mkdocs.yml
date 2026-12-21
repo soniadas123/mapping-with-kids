@@ -11,6 +11,8 @@ nav:
       - Dive into Python: courses/dive-into-python.md
   - Activities:
       - From Paper to Map: activities/from-paper-to-map.md
+  - Talks:
+      - Children's Day 2026: talks/childrens-day-2026.md
   - Feedback: feedback.md
 
 theme:
