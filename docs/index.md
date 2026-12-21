@@ -14,6 +14,8 @@ Children learn the way people who make maps for a living work. They use real
 data about places they know, make maps that answer questions, and finish with
 something they built themselves.
 
+[:fontawesome-brands-linkedin: Follow Mapping with Kids on LinkedIn](https://www.linkedin.com/company/mapping-with-kids/){ .md-button .md-button--primary target="_blank" rel="noopener" }
+
 ## Courses
 
 Courses run over several sessions, with each session building on the last.
@@ -89,5 +91,8 @@ full course needed.
 ## To know more
 
 Write to [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com).
+
+Follow [Mapping with Kids on LinkedIn](https://www.linkedin.com/company/mapping-with-kids/){ target="_blank" rel="noopener" } for new courses,
+talks and children's maps.
 
 Already joined a session? [Tell us how it went](feedback.md).
