@@ -73,11 +73,13 @@ full course needed.
 
 <div class="grid cards" markdown>
 
--   **TODO: Talk title**
+-   **A Gentle Introduction to Maps for Children**
 
     ---
 
-    Talk &middot; Children's Day, 14 November 2026 &middot; Free
+    Talk &middot; Online &middot; Ages 10 to 15 &middot; Free
+
+    Children's Day, 14 November 2026
 
     [Talk details](talks/childrens-day-2026.md)
 
