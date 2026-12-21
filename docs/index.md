@@ -29,7 +29,8 @@ Courses run over several sessions, with each session building on the last.
     Learn how satellites see the Earth, then build a real map of India from
     scratch.
 
-    January 2027, 4 days of your choice, 5 to 6 pm
+    January 2027, 4 days of your choice. Weekdays 5 to 6 pm, Saturday and
+    Sunday full day.
 
     [Course details](courses/mapping-with-kids.md)
 

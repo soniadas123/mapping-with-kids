@@ -42,7 +42,7 @@ one-to-one, so your child gets my full attention.
 
 | | |
 |---|---|
-| **When** | 4 days of your choice in January 2027, 5 to 6 pm, 1 hour each |
+| **When** | 4 days of your choice in January 2027, 1 hour each. Weekdays 5 to 6 pm, Saturday and Sunday full day. |
 | **Format** | One-to-one. I teach only one child at a time. |
 | **Ages** | 10+ |
 | **Fee** | Rs 2,000 per child, for all 4 sessions |
