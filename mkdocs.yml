@@ -15,6 +15,7 @@ nav:
 
 theme:
   name: material
+  custom_dir: overrides
   font:
     text: Nunito Sans
   palette:
@@ -36,6 +37,12 @@ theme:
     - navigation.sections
     - navigation.top
     - toc.follow
+
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/mapping-with-kids/
+      name: Mapping with Kids on LinkedIn
 
 extra_css:
   - stylesheets/extra.css

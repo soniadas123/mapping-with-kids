@@ -24,12 +24,12 @@ Courses run over several sessions, with each session building on the last.
 
     ---
 
-    Course &middot; Ages 10+ &middot; 4 sessions over 2 weekends
+    Course &middot; Ages 10+ &middot; 4 one-to-one sessions
 
     Learn how satellites see the Earth, then build a real map of India from
     scratch.
 
-    Starts 24 October 2026
+    January 2027, 4 days of your choice, 5 to 6 pm
 
     [Course details](courses/mapping-with-kids.md)
 

@@ -14,7 +14,8 @@ GIS tool to make their own maps from real data. They start with an outline of
 India and a satellite view, and by the last session they turn their maps into
 interactive maps they can click and explore.
 
-No experience is needed. Each session builds on the one before it.
+No experience is needed. Each session builds on the one before it. Sessions are
+one-to-one, so your child gets my full attention.
 
 ## Who is this for
 
@@ -41,8 +42,8 @@ No experience is needed. Each session builds on the one before it.
 
 | | |
 |---|---|
-| **When** | 2 weekends, Saturday and Sunday, 1 hour each |
-| **Starts** | 24 October 2026 |
+| **When** | 4 days of your choice in January 2027, 5 to 6 pm, 1 hour each |
+| **Format** | One-to-one. I teach only one child at a time. |
 | **Ages** | 10+ |
 | **Fee** | Rs 2,000 per child, for all 4 sessions |
 | **Also included** | Lifelong mentorship for a project of their choice. If your child gets curious about a topic and wants to explore it with maps, I will gladly guide them through it. |

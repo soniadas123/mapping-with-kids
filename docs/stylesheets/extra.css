@@ -33,3 +33,34 @@
   object-fit: cover;
   margin: 0;
 }
+
+/* Announcement banner: the message scrolls from right to left */
+.mwk-marquee {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.mwk-marquee a {
+  display: inline-block;
+  padding-left: 100%;
+  color: inherit;
+  font-weight: 700;
+  animation: mwk-scroll 18s linear infinite;
+}
+
+.mwk-marquee:hover a {
+  animation-play-state: paused;
+}
+
+@keyframes mwk-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-100%); }
+}
+
+/* No movement for visitors who ask for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .mwk-marquee a {
+    animation: none;
+    padding-left: 0;
+  }
+}
