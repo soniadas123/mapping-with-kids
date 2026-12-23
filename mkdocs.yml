@@ -1,5 +1,5 @@
 site_name: Mapping with Kids
-site_description: Hands-on map making and GIS courses for children aged 10+, taught online and one-to-one across India, plus in-person activities in Bengaluru, by a Geospatial Specialist.
+site_description: Hands-on map making and GIS courses for children aged 10+, taught online across India (one-to-one in January 2027), plus in-person activities in Bengaluru, by a Geospatial Specialist.
 site_author: Sonia Das
 site_url: https://soniadas123.github.io/mapping-with-kids/
 copyright: Copyright &copy; 2026 Sonia Das
@@ -11,8 +11,10 @@ nav:
       - Dive into Python: courses/dive-into-python.md
   - Activities:
       - From Paper to Map: activities/from-paper-to-map.md
+      - Science in the Neighbourhood: activities/science-in-the-neighbourhood.md
+      - Map Skills Colouring Book: activities/map-skills-colouring-book.md
   - Talks:
-      - Children's Day 2026: talks/childrens-day-2026.md
+      - Children's Day 2026 (past talk): talks/childrens-day-2026.md
   - Questions parents ask: faq.md
   - Feedback: feedback.md
 
@@ -37,6 +39,7 @@ theme:
         icon: material/weather-sunny
         name: Switch to light mode
   features:
+    - navigation.tabs
     - navigation.sections
     - navigation.top
     - toc.follow

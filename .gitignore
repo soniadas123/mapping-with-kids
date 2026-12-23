@@ -4,3 +4,10 @@ site/
 # Working files, kept locally only
 flyers/
 .claude/
+
+# Printables: the raw downloaded shapefile and the generated map drawings
+printables/data/raw/
+printables/build/
+
+# India colouring book: kept locally only, not published
+printables/india-colouring-book/

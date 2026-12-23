@@ -1,101 +1,212 @@
 ---
+title: Map-making courses and activities for kids
 hide:
   - navigation
   - toc
 ---
 
-# Mapping with Kids
+<div class="mwk-hero" markdown>
 
-Hands-on courses and activities in maps, satellites and code for children,
-taught by Bengaluru-based Geospatial Specialist
-[Sonia Das](https://soniadas123.github.io/soniadas/).
-Online courses for children across India; in-person activities in Bengaluru.
+<div markdown>
 
-Children learn the way people who make maps for a living work. They use real
-data about places they know, make maps that answer questions, and finish with
-something they built themselves.
+# Real maps, made by your child
 
-[:fontawesome-brands-linkedin: Follow Mapping with Kids on LinkedIn](https://www.linkedin.com/company/mapping-with-kids/){ .md-button .md-button--primary target="_blank" rel="noopener" }
+Online map-making courses for children aged 10+ across India, taught by
+Geospatial Specialist [Sonia Das](https://soniadas123.github.io/soniadas/).
+Plus free printable map and science activities.
 
-## Courses
+<span class="mwk-badge">January 2027 offer: one-to-one course, 4 sessions, Rs 2,000</span>
 
-Courses run over several sessions, with each session building on the last.
+[Book a January seat on WhatsApp](https://wa.me/919916128434?text=Hi%2C%20I%20would%20like%20to%20book%20a%20January%20seat%20for%20the%20Mapping%20with%20Kids%20course.){ .md-button .md-button--primary target="_blank" rel="noopener" }
+[See free activities](#free-to-download){ .md-button }
+
+</div>
+
+![A laptop showing a colourful map with pins and layers, with a satellite above it](images/hero-map.svg){ .mwk-hero-img }
+
+</div>
+
+## The January course
+
+<div class="mwk-featured" markdown>
+
+<span class="mwk-badge">January offer: one-to-one</span>
+
+### Mapping with Kids
+
+Learn how satellites see the Earth, then build a real map of India from
+scratch, on a free, web-based GIS tool.
+
+<div class="mwk-course" markdown>
+
+<div markdown>
+
+**What your child will build**
+
+1. **Map of India**: outline, style and a satellite view
+2. **Famous Places**: landmarks as labelled dots, with latitude and longitude
+3. **Near or Far?**: distance zones around their own city
+4. **Interactive Maps**: a map they can click, zoom and share
+
+Lifelong mentorship included: help with a map project of their own, any time
+later.
+
+</div>
+
+<div markdown>
+
+<p class="mwk-price">Rs 2,000</p>
+
+per child, for all 4 sessions
+
+- Ages **10+**, no experience needed
+- 4 one-hour sessions, online
+- 4 days of your choice in January 2027
+- Weekdays 5 to 6 pm; Saturday and Sunday any time, by booking
+
+[Book on WhatsApp](https://wa.me/919916128434?text=Hi%2C%20I%20would%20like%20to%20book%20a%20January%20seat%20for%20the%20Mapping%20with%20Kids%20course.){ .md-button .md-button--primary target="_blank" rel="noopener" }
+[Course details](courses/mapping-with-kids.md){ .md-button }
+
+</div>
+
+</div>
+
+</div>
+
+## How it works
+
+<div class="mwk-steps" markdown>
+
+<div markdown>
+<span class="mwk-step">1</span>
+
+**Send a message**
+
+On WhatsApp (+91 99161 28434) or by email to
+[sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com).
+</div>
+
+<div markdown>
+<span class="mwk-step">2</span>
+
+**Pick 4 days in January**
+
+Any 4 days that suit your family: weekday evenings or weekends.
+</div>
+
+<div markdown>
+<span class="mwk-step">3</span>
+
+**Join online**
+
+All your child needs is a laptop with a web browser. No software to install.
+</div>
+
+</div>
+
+## Free to download
+
+Printable activities for home, free and at your own pace.
 
 <div class="grid cards" markdown>
 
--   **Mapping with Kids**
+-   ![A street with a water tank, a tree, an electric pole and a drain, each with a question mark](images/science-neighbourhood.svg){ .card-img }
 
-    ---
+    **Science in the Neighbourhood**
 
-    Course &middot; Ages 10+ &middot; 4 one-to-one sessions
+    Ages 8+ &middot; Bingo game
 
-    Learn how satellites see the Earth, then build a real map of India from
-    scratch.
+    Find a drain, a water tank, an ant trail, and ask where things come from
+    and where they go.
 
-    January 2027, 4 days of your choice. Weekdays 5 to 6 pm. Saturday and
-    Sunday: any time, by booking.
+    [Download free PDF](downloads/science-in-the-neighbourhood.pdf){ .md-button .md-button--primary download }
+    [Details](activities/science-in-the-neighbourhood.md)
 
-    [Course details](courses/mapping-with-kids.md)
+-   ![A made-up island with hills, rivers, a lake, a village, a forest and a lighthouse](images/map-skills-colouring.svg){ .card-img .on-white }
 
--   **Dive into Python**
+    **Map Skills Colouring Book**
 
-    ---
+    Ages 6+ &middot; 13 pages
 
-    Course &middot; Ages 10+ &middot; Coding
+    Colour a treasure island, a town and a park, and learn compass
+    directions, map symbols, grids and contour lines.
 
-    Learn to code by exploring maps and real data about the world around you.
+    [Download free PDF](downloads/map-skills-colouring-book.pdf){ .md-button .md-button--primary download }
+    [Details](activities/map-skills-colouring-book.md)
 
-    Coming soon
+</div>
+
+## More from Mapping with Kids
+
+<div class="grid cards" markdown>
+
+-   ![A hand-drawn paper map turning into a digital map](images/paper-to-map.svg){ .card-img }
+
+    **From Paper to Map**
+
+    Activity &middot; Ages 10+ &middot; In person in Bengaluru
+
+    Draw your streets on a paper map, then watch your drawing appear on a
+    digital map of the world. Every Saturday, 10 am to 12 noon.
+
+    [Activity details](activities/from-paper-to-map.md)
+
+-   ![A line of Python code turning into a map](images/python-to-map.svg){ .card-img }
+
+    **Dive into Python**
+
+    Course &middot; Ages 10+ &middot; Coming soon
+
+    Learn to code by exploring maps and real data about the world around
+    you.
 
     [Course details](courses/dive-into-python.md)
 
 </div>
 
-## Activities
+## Why parents choose Mapping with Kids
 
-Activities are single sessions. Come along for one Saturday, no sign-up for a
-full course needed.
+<div class="mwk-steps mwk-why" markdown>
 
-<div class="grid cards" markdown>
+<div markdown>
+**Taught by a mapmaker**
 
--   **From Paper to Map**
+The course instructor is a working Geospatial Specialist, not just a
+teacher reading slides.
+</div>
 
-    ---
+<div markdown>
+**Real tools, real data**
 
-    Activity &middot; Ages 10+ &middot; 2 hours, every Saturday
+Children use the kind of mapping tools professionals use, with real data
+about places they know.
+</div>
 
-    Draw your streets on a paper map, then watch your drawing appear on a
-    digital map of the world.
+<div markdown>
+**Full attention in January**
 
-    Every Saturday from 24 October 2026
+One-to-one sessions in January 2027: one instructor, one child.
+</div>
 
-    [Activity details](activities/from-paper-to-map.md)
+<div markdown>
+**Help that lasts**
+
+Lifelong mentorship for a map project of your child's own choosing.
+</div>
 
 </div>
 
-## Talks
+<div class="mwk-closing" markdown>
 
-<div class="grid cards" markdown>
+### Ready to start?
 
--   **A Gentle Introduction to Maps for Children**
+[Book a January seat on WhatsApp](https://wa.me/919916128434?text=Hi%2C%20I%20would%20like%20to%20book%20a%20January%20seat%20for%20the%20Mapping%20with%20Kids%20course.){ .md-button .md-button--primary target="_blank" rel="noopener" }
 
-    ---
-
-    Talk &middot; Online &middot; Ages 10 to 15 &middot; Free
-
-    Children's Day, 14 November 2026
-
-    [Talk details](talks/childrens-day-2026.md)
-
-</div>
-
-## To know more
-
-Write to [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com).
-
-Follow [Mapping with Kids on LinkedIn](https://www.linkedin.com/company/mapping-with-kids/){ target="_blank" rel="noopener" } for new courses,
-talks and children's maps.
-
-Have a question? See [Questions parents ask](faq.md).
+Or write to [sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com).
+Have a question first? See [Questions parents ask](faq.md).
 
 Already joined a session? [Tell us how it went](feedback.md).
+Follow [Mapping with Kids on LinkedIn](https://www.linkedin.com/company/mapping-with-kids/){ target="_blank" rel="noopener" }
+for new courses and children's maps.
+
+</div>

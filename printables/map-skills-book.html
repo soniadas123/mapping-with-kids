@@ -1,0 +1,190 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Map Skills Colouring Book</title><style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Nunito Sans', 'Segoe UI', Arial, sans-serif;
+       color: #111; }
+.page { width: 210mm; height: 297mm; padding: 14mm 16mm;
+        page-break-after: always; display: flex; flex-direction: column;
+        overflow: hidden; }
+h1 { font-size: 30pt; margin: 0 0 3mm; }
+h2 { font-size: 20pt; margin: 0 0 2mm; }
+p, li { font-size: 12pt; line-height: 1.45; margin: 1.5mm 0; }
+.idea { font-size: 12.5pt; }
+.map { flex: 1; min-height: 0; display: flex; justify-content: center;
+       align-items: center; }
+.map img { max-width: 100%; max-height: 100%; }
+.box { border: 1.5px solid #111; border-radius: 4mm; padding: 3mm 5mm;
+       margin-top: 3mm; }
+.box p, .box li { font-size: 11.5pt; margin: 1mm 0; }
+.center { text-align: center; }
+.line { display: inline-block; border-bottom: 1.5px solid #111;
+        width: 100mm; height: 1em; vertical-align: bottom; }
+.footer { font-size: 9pt; color: #444; margin-top: auto; }
+.keyrow { display: flex; gap: 4mm; margin-top: 2mm; }
+.swatch { flex: 1; border: 1.5px solid #111; border-radius: 2mm;
+          padding: 2mm 3mm; font-size: 11pt; }
+.swatch span { display: inline-block; width: 12mm; height: 6mm;
+               border: 1.5px solid #111; vertical-align: middle;
+               margin-right: 2mm; }
+.frame { flex: 1; border: 2px solid #111; border-radius: 3mm;
+         position: relative; margin-top: 3mm; }
+.frame img { position: absolute; top: 4mm; right: 4mm; width: 30mm; }
+.ownkey { position: absolute; bottom: 4mm; left: 4mm; width: 70mm;
+          border: 1.5px solid #111; border-radius: 2mm; padding: 2mm 3mm;
+          background: #fff; }
+.ownkey p { margin: 0 0 2mm; font-weight: bold; font-size: 11pt; }
+.ownkey div { border-bottom: 1px solid #111; height: 7mm; }
+.scale img { width: 160mm; height: 160mm; }
+</style></head><body>
+    <div class='page center'>
+      <h1 style='margin-top:6mm'>My Map Skills<br>Colouring Book</h1>
+      <p>Colour a treasure island, a town and a park,<br>and learn to read
+      maps like a mapmaker</p>
+      <div class='map'><img src='build/cover.svg'></div>
+      <p style='font-size:16pt;margin-top:6mm'>This book belongs to
+      <span class='line'></span></p>
+      <p class='footer'>Mapping with Kids</p>
+    </div>
+    <div class='page'>
+      <h2>How to use this book</h2>
+      <p>A map is a picture of a place, drawn from above. Every place in
+      this book is made up, so you can colour it any way you like.</p>
+      <div class='box'>
+        <p><b>Each page teaches one map idea.</b> Read the idea at the top,
+        colour the map, then try the task at the bottom.</p>
+        <p><b>Sea is blue.</b> On every map, colour the sea and the rivers
+        blue. Mapmakers all over the world do this.</p>
+        <p><b>You will need:</b> colour pencils or crayons, a pencil and a
+        ruler.</p>
+        <p><b>Take your time.</b> One page a day is a good pace.</p>
+      </div>
+      <div class='box'>
+        <p><b>Inside this book</b></p>
+        <ol>
+          <li>The compass rose</li>
+          <li>Map symbols</li>
+          <li>Bird's-eye view</li>
+          <li>Treasure Island</li>
+          <li>Grid squares</li>
+          <li>Hills and contour lines</li>
+          <li>Where does the rain go?</li>
+          <li>A town map</li>
+          <li>Scale: how far is it?</li>
+          <li>Draw your own map</li>
+        </ol>
+      </div>
+      <p class='footer'>Answers for grown-ups are on the last page.</p>
+    </div>
+    <div class='page'>
+      <h2>1. The compass rose</h2>
+      <p class='idea'>A compass rose shows the four main directions: <b>North, East, South and West</b>. North is done for you. Going clockwise, the others are East, South and West.</p>
+      <div class='map'><img src='build/compass.svg'></div>
+      
+      <div class='box'><p><b>Your task:</b> Write E, S and W in the empty circles, then colour the compass rose. Which way does the sun rise where you live? (Hint: the sun rises in the east.)</p></div>
+    </div>
+    <div class='page'>
+      <h2>2. Map symbols</h2>
+      <p class='idea'>Maps are too small to show everything as it really looks, so mapmakers use small pictures called <b>symbols</b>. The <b>key</b> tells you what each symbol means.</p>
+      <div class='map'><img src='build/key.svg'></div>
+      <div class='box' style='height:28mm'><p>My symbol for <span class='line' style='width:60mm'></span></p></div>
+      <div class='box'><p><b>Your task:</b> Colour each symbol. Then, in the space below, make up your own symbol for your favourite place.</p></div>
+    </div>
+    <div class='page'>
+      <h2>3. Bird's-eye view</h2>
+      <p class='idea'>A map shows places from above, the way a bird sees them. From the side a tree looks tall; from above it looks like a round blob.</p>
+      <div class='map'><img src='build/birds-eye.svg'></div>
+      
+      <div class='box'><p><b>Your task:</b> In each dashed box, draw the thing as a bird would see it from above. Then draw your bed from above on the back of this page.</p></div>
+    </div>
+    <div class='page'>
+      <h2>4. Treasure Island</h2>
+      <p class='idea'>Use the key on page 2 to colour the island: trees green, the lighthouse red and white, the well grey, the bridge brown, and the sea, rivers and lake blue.</p>
+      <div class='map'><img src='build/treasure.svg'></div>
+      
+      <div class='box'><p><b>Your task:</b> Follow the dotted path. Start at the <b>lighthouse</b>. Walk <b>north</b> to the well. Walk <b>east</b> to the bridge. Walk <b>north-east</b> to the biggest tree. The treasure is a few steps <b>south</b> of the tree. Draw an X there!</p></div>
+    </div>
+    <div class='page'>
+      <h2>5. Grid squares</h2>
+      <p class='idea'>A grid splits a map into squares, so it is easy to tell someone where to look. Give the <b>letter</b> first (along the top), then the <b>number</b> (down the side).</p>
+      <div class='map'><img src='build/grid.svg'></div>
+      
+      <div class='box'><p><b>Your task:</b> Colour square C3 green. What is in square C5? Which square is the lake in? Which square is the bridge in?</p></div>
+    </div>
+    <div class='page'>
+      <h2>6. Hills and contour lines</h2>
+      <p class='idea'>A <b>contour line</b> joins places that are the same height above the sea. Each line here is 50 metres higher than the one before. Where the lines are close together, the hill is <b>steep</b>.</p>
+      <div class='map'><img src='build/contours.svg'></div>
+      <div class='keyrow'>
+          <div class='swatch'><span></span>0 to 100 m: green</div>
+          <div class='swatch'><span></span>100 to 200 m: yellow</div>
+          <div class='swatch'><span></span>above 200 m: brown</div>
+        </div>
+      <div class='box'><p><b>Your task:</b> Colour the island using the height key. Which hill is taller? Put your finger on the steepest side of a hill.</p></div>
+    </div>
+    <div class='page'>
+      <h2>7. Where does the rain go?</h2>
+      <p class='idea'>Rain falls on the hills and always flows <b>downhill</b>. Small streams join into rivers, and rivers carry the water to the sea. Where water collects in a hollow, a <b>lake</b> forms.</p>
+      <div class='map'><img src='build/rain.svg'></div>
+      
+      <div class='box'><p><b>Your task:</b> Colour the rivers and the lake blue. Draw a raindrop on top of the tallest hill and trace its way down to the sea. Which river does it join?</p></div>
+    </div>
+    <div class='page'>
+      <h2>8. A town map</h2>
+      <p class='idea'>Town maps show streets, buildings and parks. Street names help you find your way. The star marks your house.</p>
+      <div class='map'><img src='build/town.svg'></div>
+      
+      <div class='box'><p><b>Your task:</b> Colour the town. Then colour the way from the house with the star to the school. Which streets did you walk along? How many turns did you take?</p></div>
+    </div>
+    <div class='page'>
+      <h2>9. Scale: how far is it?</h2>
+      <p class='idea'>A <b>scale bar</b> tells you how big things really
+      are. On this map, <b>1 centimetre on paper is 10 metres</b> in the
+      park.</p>
+      <div class='map scale'><img src='build/scale.svg'></div>
+      <div class='box'><p><b>Your task:</b> Colour the park. Then use a ruler
+      and the scale bar: how long is the dotted path from the gate to the
+      pond? How wide is the park, from the west fence to the east
+      fence?</p>
+      <p style='font-size:9.5pt'>Print this page at 100% (actual size) for
+      the ruler to work.</p></div>
+    </div>
+    <div class='page'>
+      <h2>10. Draw your own map</h2>
+      <p class='idea'>Now you are the mapmaker. Draw a map of your room, your
+      street, or a made-up island. Add symbols, and explain them in the
+      key.</p>
+      <div class='frame'>
+        <img src='build/small-compass.svg'>
+        <div class='ownkey'><p>Key</p><div></div><div></div><div></div>
+        <div></div><div></div></div>
+      </div>
+      <p>My map is called <span class='line'></span></p>
+    </div>
+    <div class='page'>
+      <h2>About this book</h2>
+      <p>This colouring book is part of <b>Mapping with Kids</b>: hands-on
+      courses and activities in maps, satellites and code for children.</p>
+      <p>More free activities and courses:<br>
+      <b>soniadas123.github.io/mapping-with-kids</b></p>
+      <p>Questions or ideas? Write to <b>sonia.geoai@gmail.com</b></p>
+      <p>All the places in this book are made up. The island's hills,
+      contour lines and rivers were drawn by a computer from one height map,
+      so the rivers really do flow downhill.</p>
+      <div class='box'>
+        <p><b>Answers for grown-ups</b></p>
+        <ul>
+          <li>Compass rose: E is on the right, S at the bottom, W on the
+          left.</li>
+          <li>Grid squares: square C5 has the lighthouse. The lake is
+          in D3. The bridge is in D4. (The well is in
+          C4.)</li>
+          <li>Hills: the western hill is taller, at about
+          250 m. The eastern hill is about
+          200 m.</li>
+          <li>Scale: the path from the gate to the pond is 80 m. The park is
+          140 m wide.</li>
+        </ul>
+      </div>
+      <p class='footer'>Free to print and share for personal and classroom
+      use.</p>
+    </div></body></html>

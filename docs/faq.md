@@ -11,7 +11,9 @@ Specialist based in Bengaluru.
 ## Are there online map-making or GIS classes for kids in India?
 
 Yes. The [Mapping with Kids course](courses/mapping-with-kids.md) is taught
-online, one-to-one, so children can join from anywhere in India. Over 4
+online, so children can join from anywhere in India. In January 2027 it is
+one-to-one (a January offer); from February 2027 it runs in small online
+groups. Over 4
 sessions they use a free, web-based GIS tool to build their own maps, starting
 with a map of India and finishing with an interactive map they can share.
 
@@ -31,15 +33,17 @@ before it.
 
 ## Is the class one-to-one?
 
-Yes. The Mapping with Kids course is one-to-one: the course instructor teaches
-only one child at a time, so each child gets full attention.
+In January 2027, yes, as a January offer: the course instructor teaches only
+one child at a time, so each child gets full attention. From February 2027 the
+course runs in small online groups. Write to
+[sonia.geoai@gmail.com](mailto:sonia.geoai@gmail.com) to know more.
 
 ## When are the January 2027 sessions?
 
 In January 2027 the Mapping with Kids course runs on all days. Parents choose
 4 days, with one 1-hour session on each. On weekdays sessions are from 5 to
 6 pm. On Saturday and Sunday courses run all day: email to book a time that
-suits you.
+suits you. One-to-one sessions are a January offer.
 
 ## How much does the course cost?
 
@@ -58,6 +62,12 @@ Children build four maps, one in each session:
 
 See the [course page](courses/mapping-with-kids.md) for details.
 
+## Will my child get a certificate?
+
+No, the course does not give a certificate. Children finish with something
+they can show instead: four maps they made themselves, including an
+interactive map they can share with family, friends and teachers.
+
 ## What does my child need for the online course?
 
 A laptop with a web browser (Chrome or Edge) and an internet connection. There
@@ -69,6 +79,18 @@ Yes. [From Paper to Map](activities/from-paper-to-map.md) is a 2-hour
 in-person activity in Bengaluru for children aged 10 and above, held every
 Saturday from 10 am to 12 noon. Children draw their streets on a paper map,
 then see the drawing appear on a digital map of the world.
+
+## Are there free activities my child can do at home?
+
+Yes, two printable activities, free to download and done at your own pace:
+
+- [Science in the Neighbourhood](activities/science-in-the-neighbourhood.md)
+  is a bingo game for ages 8+. Children explore their street with a grown-up
+  and ask where things come from and where they go: water, rubbish,
+  electricity and food.
+- The [Map Skills Colouring Book](activities/map-skills-colouring-book.md) is
+  for ages 6+. Children colour a made-up island, town and park, and learn
+  compass directions, map symbols, grid squares, contour lines and scale.
 
 ## How do I book or ask a question?
 
