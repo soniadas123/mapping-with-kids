@@ -73,6 +73,14 @@ interactive map they can share with family, friends and teachers.
 A laptop with a web browser (Chrome or Edge) and an internet connection. There
 is no software to install.
 
+## How do you protect children's privacy?
+
+Photos and names of enrolled children are never shown, and children's work is
+shown only with a parent's permission. Children are never asked to share a
+home or school address, and they learn what is safe to put on a map before
+they share one. Read more on the [children's privacy](childrens-privacy.md)
+page.
+
 ## Are there in-person map activities for kids in Bengaluru?
 
 Yes. [From Paper to Map](activities/from-paper-to-map.md) is a 2-hour
@@ -85,9 +93,9 @@ then see the drawing appear on a digital map of the world.
 Yes, two printable activities, free to download and done at your own pace:
 
 - [Science in the Neighbourhood](activities/science-in-the-neighbourhood.md)
-  is a bingo game for ages 8+. Children explore their street with a grown-up
-  and ask where things come from and where they go: water, rubbish,
-  electricity and food.
+  is a map-making booklet for ages 8+. Children explore their street with a
+  grown-up, make five maps of it, then follow where water, rubbish,
+  electricity and food come from and where they go.
 - The [Map Skills Colouring Book](activities/map-skills-colouring-book.md) is
   for ages 6+. Children colour a made-up island, town and park, and learn
   compass directions, map symbols, grid squares, contour lines and scale.

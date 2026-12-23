@@ -144,7 +144,7 @@
 }
 
 .md-typeset .mwk-steps.mwk-why {
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 }
 
 .md-typeset .mwk-steps > div {
@@ -209,4 +209,29 @@
     text-align: center;
     margin: 0.4em 0;
   }
+}
+
+/* ---------- "Look inside": a row of book pages that scrolls sideways ---------- */
+.md-typeset .mwk-pages {
+  overflow-x: auto;
+  padding: 0.5em 0 1em;
+}
+
+.md-typeset .mwk-pages p {
+  display: flex;
+  gap: 1em;
+  margin: 0;
+}
+
+.md-typeset .mwk-pages a {
+  flex: 0 0 210px;
+}
+
+/* White paper with a thin edge, so pages look right in dark mode too */
+.md-typeset .mwk-pages img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  background: #fff;
+  border: 1px solid #999;
 }

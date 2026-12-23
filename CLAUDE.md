@@ -42,3 +42,14 @@
 
 \- Do not use emojis
 
+## Children's Privacy (business rule)
+
+Mapping with Kids teaches families about private data, especially for minors.
+Every page, printable, course and activity must follow these rules:
+
+- Never show photos or names of enrolled children. Show children's work only with a parent's written permission.
+- Never ask children to share, write down or publish a home address, school name or address, phone number or full name.
+- Never invite families to send or post maps that show a child's home, street or school.
+- Maps that will be shared or uploaded use public places, not a child's home or school.
+- Anything where children draw a real place includes a short "Keep it private" note.
+- Keep `docs/childrens-privacy.md` true: do not add anything that breaks its promises.

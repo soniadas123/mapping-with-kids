@@ -2,7 +2,7 @@
 
 Every place in this book is made up: an island, a town and a park. Each page
 teaches one map idea (compass, key, bird's-eye view, grid, contours, rivers,
-scale). Pages are drawn as black line art with matplotlib, put together in
+scale), and a last page matches the words to pictures. Pages are drawn as black line art with matplotlib, put together in
 map-skills-book.html, and printed to a PDF with Microsoft Edge.
 
 Run from the project folder:
@@ -529,6 +529,78 @@ def draw_own_map_page():
     return save(fig, "small-compass")
 
 
+# The matching page: words down the left, pictures down the right (A to F)
+MAP_WORDS = ["Compass rose", "Key", "Grid squares", "Contour lines", "River",
+             "Scale bar"]
+WORD_PICTURES = ["Scale bar", "Contour lines", "Key", "River", "Compass rose",
+                 "Grid squares"]
+
+
+def word_answers():
+    """The letter of the picture that matches each word."""
+    return ", ".join(f"{word} {'ABCDEF'[WORD_PICTURES.index(word)]}"
+                     for word in MAP_WORDS)
+
+
+def draw_words_page():
+    fig, ax = new_map(9.1, 10.9, (0, 100), (0, 120))
+
+    def small_scale_bar(x, y):
+        for k in range(4):
+            ax.add_patch(Rectangle((x - 12 + k * 6, y - 1), 6, 3, **outline(
+                facecolor="black" if k % 2 == 0 else "white")))
+        for k in range(5):
+            ax.text(x - 12 + k * 6, y - 2.5, f"{k * 10}", ha="center",
+                    va="top", fontsize=10)
+        ax.text(x, y + 4, "metres", ha="center", fontsize=10)
+
+    def small_contours(x, y):
+        for size in (1, 0.68, 0.36):
+            ax.add_patch(Ellipse((x + 2 * (1 - size), y), 25 * size,
+                                 15 * size, angle=10, **outline()))
+
+    def small_key(x, y):
+        ax.add_patch(Rectangle((x - 12, y - 8), 24, 16, **outline(zorder=4)))
+        tree(ax, x - 7, y + 4, 4)
+        house(ax, x - 7, y - 4, 4)
+        ax.text(x - 2, y + 4, "Tree", va="center", fontsize=12, zorder=6)
+        ax.text(x - 2, y - 4, "House", va="center", fontsize=12, zorder=6)
+
+    def small_river(x, y):
+        along = np.linspace(-12, 12, 60)
+        middle = y + 3 * np.sin(along / 3.2)
+        ax.fill_between(x + along, middle - 2, middle + 2, facecolor="white",
+                        edgecolor="black", linewidth=LINE)
+        for dx, dy in [(-9, 7), (4, -6), (9, 6.5)]:
+            tree(ax, x + dx, y + dy, 3)
+
+    def small_compass(x, y):
+        compass(ax, x, y, 5.5, letters=("N", "E", "S", "W"))
+
+    def small_grid(x, y):
+        for col in range(4):
+            ax.text(x - 7.5 + col * 5, y + 7, "ABCD"[col], ha="center",
+                    fontsize=10)
+            for row in range(3):
+                ax.add_patch(Rectangle((x - 10 + col * 5, y + 1 - row * 5),
+                                       5, 5, **outline()))
+        for row in range(3):
+            ax.text(x - 12, y + 3.5 - row * 5, f"{row + 1}", ha="center",
+                    va="center", fontsize=10)
+
+    draw = {"Scale bar": small_scale_bar, "Contour lines": small_contours,
+            "Key": small_key, "River": small_river,
+            "Compass rose": small_compass, "Grid squares": small_grid}
+    for k, (word, picture) in enumerate(zip(MAP_WORDS, WORD_PICTURES)):
+        y = 110 - k * 20
+        ax.text(1, y, word, fontsize=20, fontweight="bold", va="center")
+        for x in (36, 60):
+            ax.add_patch(Circle((x, y), 1, **outline(facecolor="black")))
+        ax.text(65, y, "ABCDEF"[k], fontsize=16, ha="center", va="center")
+        draw[picture](84, y)
+    return save(fig, "words")
+
+
 # ---------------------------------------------------------------------------
 # 5. Put the pages together
 # ---------------------------------------------------------------------------
@@ -624,6 +696,7 @@ def build_pages():
           <li>A town map</li>
           <li>Scale: how far is it?</li>
           <li>Draw your own map</li>
+          <li>Map words</li>
         </ol>
       </div>
       <p class='footer'>Answers for grown-ups are on the last page.</p>
@@ -735,7 +808,8 @@ def build_pages():
       <h2>10. Draw your own map</h2>
       <p class='idea'>Now you are the mapmaker. Draw a map of your room, your
       street, or a made-up island. Add symbols, and explain them in the
-      key.</p>
+      key. If you draw a real place, do not write your address or your
+      school's name, and keep the map at home.</p>
       <div class='frame'>
         <img src='{draw_own_map_page()}'>
         <div class='ownkey'><p>Key</p><div></div><div></div><div></div>
@@ -743,6 +817,14 @@ def build_pages():
       </div>
       <p>My map is called <span class='line'></span></p>
     </div>""")
+
+    pages.append(page(
+        "11. Map words",
+        "You have learned lots of map words. Can you remember what each one "
+        "means?",
+        draw_words_page(),
+        "Draw a line from each word to its picture. Then colour the "
+        "pictures."))
 
     pages.append(f"""
     <div class='page'>
@@ -768,6 +850,7 @@ def build_pages():
           {peak_height(*PEAKS[1])} m.</li>
           <li>Scale: the path from the gate to the pond is 80 m. The park is
           140 m wide.</li>
+          <li>Map words: {word_answers()}.</li>
         </ul>
       </div>
       <p class='footer'>Free to print and share for personal and classroom

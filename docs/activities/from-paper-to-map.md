@@ -33,6 +33,13 @@ real map data.
 **Tools they'll meet:** a free website that reads hand-drawn maps, and real
 map-making software to see everyone's drawings on one map.
 
+!!! danger "Keep it private"
+    Children map the places everyone shares: parks, shops, trees and
+    shortcuts. They do not mark their own home or school, or write names,
+    addresses or phone numbers on the map. The course instructor checks every
+    map before it is photographed. Read more about
+    [children's privacy](../childrens-privacy.md).
+
 ## Schedule
 
 | | |

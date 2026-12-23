@@ -114,25 +114,25 @@ Printable activities for home, free and at your own pace.
 
     **Science in the Neighbourhood**
 
-    Ages 8+ &middot; Bingo game
+    Ages 8+ &middot; 12 pages
 
-    Find a drain, a water tank, an ant trail, and ask where things come from
-    and where they go.
+    Make an atlas of your own street, then follow where water, rubbish,
+    electricity and food come from and where they go.
 
-    [Download free PDF](downloads/science-in-the-neighbourhood.pdf){ .md-button .md-button--primary download }
-    [Details](activities/science-in-the-neighbourhood.md)
+    [Look inside](activities/science-in-the-neighbourhood.md#look-inside){ .md-button .md-button--primary }
+    [Download free PDF](downloads/science-in-the-neighbourhood.pdf){ .md-button download }
 
 -   ![A made-up island with hills, rivers, a lake, a village, a forest and a lighthouse](images/map-skills-colouring.svg){ .card-img .on-white }
 
     **Map Skills Colouring Book**
 
-    Ages 6+ &middot; 13 pages
+    Ages 6+ &middot; 14 pages
 
     Colour a treasure island, a town and a park, and learn compass
     directions, map symbols, grids and contour lines.
 
-    [Download free PDF](downloads/map-skills-colouring-book.pdf){ .md-button .md-button--primary download }
-    [Details](activities/map-skills-colouring-book.md)
+    [Look inside](activities/map-skills-colouring-book.md#look-inside){ .md-button .md-button--primary }
+    [Download free PDF](downloads/map-skills-colouring-book.pdf){ .md-button download }
 
 </div>
 
@@ -192,6 +192,13 @@ One-to-one sessions in January 2027: one instructor, one child.
 **Help that lasts**
 
 Lifelong mentorship for a map project of your child's own choosing.
+</div>
+
+<div markdown>
+**Privacy comes first**
+
+Children learn what to keep off a map. See our
+[privacy promises](childrens-privacy.md).
 </div>
 
 </div>

@@ -19,6 +19,11 @@ shape future courses and activities.
 Form not showing?
 [Open the form in a new tab](https://forms.gle/NwAevjw4FSU3Dgtn6){ target="_blank" rel="noopener" }
 
+!!! danger "Keep addresses private"
+    Please do not send maps or photos that show your home, your street or
+    your child's school. Home and school addresses are personal information.
+    Read more about [children's privacy](childrens-privacy.md).
+
 ## What parents say
 
 Testimonials from parents will appear here soon.
@@ -31,4 +36,5 @@ Maps and other work shared by parents will appear here soon.
 
 **Our privacy policy:** we never show photos or names of enrolled children on
 this website. We only show children's maps and other work, and parents'
-testimonials, and only with a parent's permission, as given in the form.
+testimonials, and only with a parent's permission, given in writing. See all
+our [privacy promises](childrens-privacy.md#our-promises).

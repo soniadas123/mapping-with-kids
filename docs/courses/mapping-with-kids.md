@@ -34,6 +34,9 @@ small online groups.
 | 3 | **Near or Far?** | Distance zones around their own city. How to ask a map a question and get an answer. |
 | 4 | **Interactive Maps** | Maps you can click, zoom and explore. How to turn their map into an interactive web map they can share. |
 
+Before sharing a map, children also learn what to keep off it, such as their
+home and school. See [children's privacy](../childrens-privacy.md).
+
 ## What you need
 
 - A laptop with a web browser (Chrome or Edge)
