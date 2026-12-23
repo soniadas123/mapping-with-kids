@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" font-family="Nunito Sans, Segoe UI, Arial, sans-serif">
+  <title>A street with a water tank, a tree, an electric pole and a drain, each with a question</title>
+  <rect width="520" height="300" fill="#e8f1fb"/>
+  <!-- sun -->
+  <circle cx="455" cy="55" r="22" fill="#ffc94d"/>
+  <!-- road and pavement -->
+  <rect x="0" y="235" width="520" height="65" fill="#9aa3ad"/>
+  <rect x="0" y="225" width="520" height="12" fill="#c9cdd2"/>
+  <path d="M20 268h50M110 268h50M200 268h50M290 268h50M380 268h50M470 268h40" stroke="#fff" stroke-width="4"/>
+  <!-- house with water tank -->
+  <rect x="40" y="130" width="120" height="95" fill="#f6d7b0" stroke="#5a4632" stroke-width="2"/>
+  <rect x="60" y="160" width="25" height="25" fill="#bfe0f5" stroke="#5a4632" stroke-width="2"/>
+  <rect x="110" y="175" width="28" height="50" fill="#a46a3f" stroke="#5a4632" stroke-width="2"/>
+  <rect x="95" y="100" width="45" height="30" rx="4" fill="#3f6fb5" stroke="#23406b" stroke-width="2"/>
+  <!-- tap on the wall -->
+  <path d="M40 200h-14v10" stroke="#555" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- tree -->
+  <rect x="232" y="160" width="14" height="65" fill="#8a5a33"/>
+  <circle cx="239" cy="140" r="42" fill="#5fae5f"/>
+  <circle cx="222" cy="128" r="6" fill="#f28fb8"/><circle cx="252" cy="120" r="6" fill="#f28fb8"/><circle cx="246" cy="150" r="6" fill="#f28fb8"/>
+  <!-- electric pole and wires -->
+  <rect x="356" y="70" width="8" height="155" fill="#6b6b6b"/>
+  <rect x="336" y="80" width="48" height="6" fill="#6b6b6b"/>
+  <path d="M340 83C420 100 470 95 520 90M380 83C440 100 480 100 520 104" stroke="#333" stroke-width="1.5" fill="none"/>
+  <!-- drain grate -->
+  <rect x="420" y="226" width="56" height="10" fill="#555"/>
+  <path d="M428 226v10M438 226v10M448 226v10M458 226v10M468 226v10" stroke="#9aa3ad" stroke-width="2"/>
+  <!-- question bubbles -->
+  <g font-size="26" font-weight="700" fill="#1f5fae" text-anchor="middle">
+    <circle cx="118" cy="70" r="20" fill="#fff" stroke="#1f5fae" stroke-width="2.5"/><text x="118" y="79">?</text>
+    <circle cx="300" cy="95" r="20" fill="#fff" stroke="#1f5fae" stroke-width="2.5"/><text x="300" y="104">?</text>
+    <circle cx="400" cy="40" r="20" fill="#fff" stroke="#1f5fae" stroke-width="2.5"/><text x="400" y="49">?</text>
+    <circle cx="448" cy="190" r="20" fill="#fff" stroke="#1f5fae" stroke-width="2.5"/><text x="448" y="199">?</text>
+  </g>
+</svg>

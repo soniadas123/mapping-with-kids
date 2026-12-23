@@ -68,3 +68,170 @@
     padding-left: 0;
   }
 }
+
+/* Black line drawings (the India outline) stay visible in dark mode */
+.md-typeset img.on-white {
+  background: #fff;
+  padding: 1em;
+}
+
+/* ---------- Home page: the shop window ---------- */
+
+/* Hero: words on the left, picture on the right; stacked on phones */
+.md-typeset .mwk-hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 2em;
+  align-items: center;
+  margin-bottom: 1.5em;
+}
+
+.md-typeset .mwk-hero h1 {
+  font-size: 2.4em;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 0.5em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .mwk-hero-img {
+  width: 100%;
+  margin: 0;
+}
+
+/* The amber "January offer" pill */
+.md-typeset .mwk-badge {
+  display: inline-block;
+  background: var(--md-accent-fg-color);
+  color: #000;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.3em 0.9em;
+  margin: 0.3em 0 0.8em;
+}
+
+/* The featured course card, outlined in the theme's blue */
+.md-typeset .mwk-featured {
+  border: 2px solid var(--md-primary-fg-color);
+  border-radius: 10px;
+  padding: 1.2em 1.5em;
+}
+
+.md-typeset .mwk-featured h3 {
+  margin-top: 0.4em;
+}
+
+/* Inside the course card: what they build, then price and booking */
+.md-typeset .mwk-course {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2em;
+}
+
+.md-typeset .mwk-price {
+  font-size: 2.4em;
+  font-weight: 800;
+  line-height: 1;
+  margin: 0 0 0.2em;
+  color: var(--md-primary-fg-color);
+}
+
+/* "How it works" steps and the "Why parents choose" points, side by side */
+.md-typeset .mwk-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2em;
+}
+
+.md-typeset .mwk-steps.mwk-why {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.md-typeset .mwk-steps > div {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 1em;
+}
+
+.md-typeset .mwk-step {
+  display: inline-block;
+  width: 2em;
+  height: 2em;
+  line-height: 2em;
+  text-align: center;
+  border-radius: 50%;
+  background: var(--md-primary-fg-color);
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Card pictures all the same height */
+.md-typeset .grid.cards .card-img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin: 0 0 0.8em;
+}
+
+/* Closing band with the booking button again */
+.md-typeset .mwk-closing {
+  margin-top: 2em;
+  padding: 1.5em;
+  border-radius: 10px;
+  background: var(--md-code-bg-color);
+  text-align: center;
+}
+
+.md-typeset .mwk-closing h3 {
+  margin-top: 0;
+}
+
+/* Phones and small tablets: one column, full-width hero buttons */
+@media (max-width: 760px) {
+  .md-typeset .mwk-hero,
+  .md-typeset .mwk-course,
+  .md-typeset .mwk-steps,
+  .md-typeset .mwk-steps.mwk-why {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .mwk-hero h1 {
+    font-size: 1.9em;
+  }
+
+  .md-typeset .mwk-hero-img {
+    max-width: 260px;
+    margin: 0 auto;
+  }
+
+  .md-typeset .mwk-hero .md-button {
+    display: block;
+    text-align: center;
+    margin: 0.4em 0;
+  }
+}
+
+/* ---------- "Look inside": a row of book pages that scrolls sideways ---------- */
+.md-typeset .mwk-pages {
+  overflow-x: auto;
+  padding: 0.5em 0 1em;
+}
+
+.md-typeset .mwk-pages p {
+  display: flex;
+  gap: 1em;
+  margin: 0;
+}
+
+.md-typeset .mwk-pages a {
+  flex: 0 0 210px;
+}
+
+/* White paper with a thin edge, so pages look right in dark mode too */
+.md-typeset .mwk-pages img {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  background: #fff;
+  border: 1px solid #999;
+}

@@ -2,30 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://soniadas123.github.io/mapping-with-kids/</loc>
-         <lastmod>2026-12-21</lastmod>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://soniadas123.github.io/mapping-with-kids/childrens-privacy/</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://soniadas123.github.io/mapping-with-kids/faq/</loc>
-         <lastmod>2026-12-21</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://soniadas123.github.io/mapping-with-kids/feedback/</loc>
-         <lastmod>2026-12-21</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://soniadas123.github.io/mapping-with-kids/activities/from-paper-to-map/</loc>
-         <lastmod>2026-12-21</lastmod>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://soniadas123.github.io/mapping-with-kids/activities/map-skills-colouring-book/</loc>
+         <lastmod>2026-12-23</lastmod>
+    </url>
+    <url>
+         <loc>https://soniadas123.github.io/mapping-with-kids/activities/science-in-the-neighbourhood/</loc>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://soniadas123.github.io/mapping-with-kids/courses/dive-into-python/</loc>
-         <lastmod>2026-12-21</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://soniadas123.github.io/mapping-with-kids/courses/mapping-with-kids/</loc>
-         <lastmod>2026-12-21</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
     <url>
          <loc>https://soniadas123.github.io/mapping-with-kids/talks/childrens-day-2026/</loc>
-         <lastmod>2026-12-21</lastmod>
+         <lastmod>2026-12-23</lastmod>
     </url>
 </urlset>

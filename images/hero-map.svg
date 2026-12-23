@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <title>A laptop showing a colourful map with pins and layers, with a satellite above it</title>
+  <!-- sky circle behind -->
+  <circle cx="250" cy="190" r="165" fill="#e8f1fb"/>
+  <!-- satellite and its view cone -->
+  <path d="M352 62 L250 150 L330 168 Z" fill="#ffc94d" opacity="0.35"/>
+  <g transform="rotate(-25 360 55)">
+    <rect x="340" y="45" width="40" height="22" rx="3" fill="#6b7b8f"/>
+    <rect x="296" y="49" width="40" height="14" fill="#1f5fae"/>
+    <rect x="384" y="49" width="40" height="14" fill="#1f5fae"/>
+    <path d="M306 49v14M316 49v14M326 49v14M394 49v14M404 49v14M414 49v14" stroke="#e8f1fb" stroke-width="1.5"/>
+    <circle cx="360" cy="74" r="4" fill="#6b7b8f"/>
+  </g>
+  <!-- laptop screen -->
+  <rect x="95" y="120" width="290" height="180" rx="10" fill="#2b3440"/>
+  <rect x="107" y="132" width="266" height="156" rx="3" fill="#cfe8b8"/>
+  <!-- map on the screen: land, lake, river, roads -->
+  <path d="M107 170 C150 150 190 175 230 160 C280 142 320 165 373 150 V288 H107 Z" fill="#9fd39f"/>
+  <path d="M107 230 C160 215 210 245 260 228 C300 214 340 232 373 222 V288 H107 Z" fill="#6fbf73"/>
+  <ellipse cx="300" cy="200" rx="34" ry="16" fill="#5aa9e6"/>
+  <path d="M120 288 C150 250 200 240 240 225 C262 216 270 210 280 204" stroke="#5aa9e6" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M107 236 C150 240 190 262 250 256 C310 250 330 232 373 214" stroke="#ffffff" stroke-width="6" fill="none"/>
+  <path d="M190 132 L222 288" stroke="#ffffff" stroke-width="6"/>
+  <!-- map layers in the corner -->
+  <g transform="translate(118 140)">
+    <path d="M0 22 L24 12 L48 22 L24 32 Z" fill="#ffffff" stroke="#2b3440" stroke-width="1.5"/>
+    <path d="M0 15 L24 5 L48 15 L24 25 Z" fill="#ffc94d" stroke="#2b3440" stroke-width="1.5"/>
+    <path d="M0 8 L24 -2 L48 8 L24 18 Z" fill="#f28fb8" stroke="#2b3440" stroke-width="1.5"/>
+  </g>
+  <!-- pins -->
+  <g fill="#e5484d" stroke="#ffffff" stroke-width="2">
+    <path d="M250 210 c-10 0 -16 -8 -16 -15 a16 16 0 0 1 32 0 c0 7 -6 15 -16 15 z" transform="translate(0 -20)"/>
+    <path d="M170 236 c-8 0 -13 -6 -13 -12 a13 13 0 0 1 26 0 c0 6 -5 12 -13 12 z" transform="translate(0 -14)"/>
+    <path d="M340 262 c-8 0 -13 -6 -13 -12 a13 13 0 0 1 26 0 c0 6 -5 12 -13 12 z" transform="translate(0 -14)"/>
+  </g>
+  <g fill="#ffffff"><circle cx="250" cy="175" r="5"/><circle cx="170" cy="210" r="4"/><circle cx="340" cy="236" r="4"/></g>
+  <!-- laptop base -->
+  <path d="M60 300 H420 L405 322 H75 Z" fill="#6b7b8f"/>
+  <rect x="210" y="300" width="60" height="6" rx="3" fill="#2b3440"/>
+</svg>
